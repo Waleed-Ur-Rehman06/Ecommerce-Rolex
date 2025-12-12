@@ -1,0 +1,12 @@
+{
+  "name": "rolex-ecommerce",
+  "version": "1.0.0",
+  "description": "Luxury Rolex Watch E-Commerce Product Page",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["ecommerce", "rolex", "watch"],
+  "author": "Your Name",
+  "license": "ISC"
+}
